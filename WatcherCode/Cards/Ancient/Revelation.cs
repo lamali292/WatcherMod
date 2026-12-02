@@ -11,8 +11,6 @@ using Watcher.Code.Stances;
 
 namespace Watcher.Code.Cards.Ancient;
 
-// Orobas (Archaic Tooth) upgrade of Vigilance: cheaper and it keeps coming back. Leaving Calm pays out its energy,
-// and every exit returns this card, so Calm -> another stance -> Calm becomes a loop.
 [Pool(typeof(WatcherCardPool))]
 public sealed class Revelation : WatcherCardModel, IOnStanceChange
 {

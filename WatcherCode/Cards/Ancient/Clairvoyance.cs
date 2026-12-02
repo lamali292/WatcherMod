@@ -7,7 +7,6 @@ using Watcher.Code.Powers;
 
 namespace Watcher.Code.Cards.Ancient;
 
-// Darv's offering (not an Orobas upgrade): Scry engine, so the two Ancient cards don't both revolve around stances.
 [Pool(typeof(WatcherCardPool))]
 public sealed class Clairvoyance : WatcherCardModel
 {
